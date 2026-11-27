@@ -104,11 +104,6 @@ AI engineering student at **HESTIM** in Casablanca. I build **multi-agent system
 
 <img src="https://streak-stats.demolab.com?user=gatsoundoujuniior-netizen&theme=transparent&hide_border=true&background=0A0624&ring=A855F7&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=A09CB8&dates=A09CB8&currStreakNum=FFFFFF&sideNums=FFFFFF&stroke=1E1250" alt="GitHub streak" width="70%">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gatsoundoujuniior-netizen/gatsoundoujuniior-netizen/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/gatsoundoujuniior-netizen/gatsoundoujuniior-netizen/output/snake.svg" alt="Contribution snake animation" width="100%">
-</picture>
-
 </div>
 
 <div align="center">
