@@ -43,7 +43,7 @@ AI engineering student at **HESTIM** in Casablanca. I build **multi-agent system
 | 🛡️ [multi-agent-ai-governance](https://github.com/gatsoundoujuniior-netizen/multi-agent-ai-governance) | Master data management on public SEC data, catalogued in OpenMetadata | 8,485 golden records, 0 duplicates, country completeness from 49% to 98.8% |
 | 🕵️ [REPLYAICHALLENGE](https://github.com/gatsoundoujuniior-netizen/REPLYAICHALLENGE) | Multi-agent fraud detection with a screener, a validator and a Chief Fraud Officer agent | Top 13% of 1,975 teams, €30,600 flagged on a $40 API budget |
 | ⚓ [-sentinel-pacte](https://github.com/gatsoundoujuniior-netizen/-sentinel-pacte) | IoT anomaly detection for port warehouses with Isolation Forest | 96.8% average recall across 6 scenarios |
-| 🇫🇷 [french-llm-response-evaluation](https://github.com/gatsoundoujuniior-netizen/french-llm-response-evaluation) | Reproducible rubric to evaluate AI responses in French | One command validates every score |
+| 🎙️ [speech-to-text-transformer](https://github.com/gatsoundoujuniior-netizen/speech-to-text-transformer) | French speech recognition: a Transformer + CTC written from scratch in PyTorch, trained on 894 h | 43.3% test WER with 3.6M parameters, 70× faster than real time on CPU |
 | 🧠 [langchain-agent-tools](https://github.com/gatsoundoujuniior-netizen/langchain-agent-tools) | AI agent built step by step: memory, tools, web search and middleware | LangChain and LangGraph notebook |
 | 📄 [pdf-rag-assistant](https://github.com/gatsoundoujuniior-netizen/pdf-rag-assistant) | RAG over PDF documents with a Streamlit app | LLM-as-a-Judge evaluation |
 
