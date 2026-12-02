@@ -33,6 +33,7 @@ AI engineering student at **HESTIM** in Casablanca. I build **multi-agent system
 ## 🔭 What I'm working on
 
 - **[Data governance for AI agents](https://github.com/gatsoundoujuniior-netizen/multi-agent-ai-governance):** team project. I built the Finance master data: one golden record per company from 3 SEC sources. Next step: a governance engine that answers ALLOW or DENY to every data request.
+- **[Engine Health Monitoring](https://github.com/gatsoundoujuniior-netizen/engine-health-monitoring):** anomaly detection on aircraft engine data with an autoencoder and a VAE, industrialised with DVC, MLflow, FastAPI, Docker and Prometheus/Grafana.
 - **Multimodal RAG** (publishing soon): text and image search across PDFs, exposed as a tool for a LangChain agent.
 - **J-ONE:** voice interaction in French and English for a humanoid robot, as a team.
 
@@ -42,10 +43,10 @@ AI engineering student at **HESTIM** in Casablanca. I build **multi-agent system
 |---|---|---|
 | 🛡️ [multi-agent-ai-governance](https://github.com/gatsoundoujuniior-netizen/multi-agent-ai-governance) | Master data management on public SEC data, catalogued in OpenMetadata | 8,485 golden records, 0 duplicates, country completeness from 49% to 98.8% |
 | 🕵️ [REPLYAICHALLENGE](https://github.com/gatsoundoujuniior-netizen/REPLYAICHALLENGE) | Multi-agent fraud detection with a screener, a validator and a Chief Fraud Officer agent | Top 13% of 1,975 teams, €30,600 flagged on a $40 API budget |
+| ✈️ [engine-health-monitoring](https://github.com/gatsoundoujuniior-netizen/engine-health-monitoring) | Aircraft engine health monitoring: an autoencoder learns normal behaviour, its reconstruction error flags degradation (MLOps pipeline in progress) | On NASA C-MAPSS, the score rises before failure on 15/15 unseen engines (Spearman −0.41 vs −0.31 for PCA) |
 | ⚓ [-sentinel-pacte](https://github.com/gatsoundoujuniior-netizen/-sentinel-pacte) | IoT anomaly detection for port warehouses with Isolation Forest | 96.8% average recall across 6 scenarios |
 | 🎙️ [speech-to-text-transformer](https://github.com/gatsoundoujuniior-netizen/speech-to-text-transformer) | French speech recognition: a Transformer + CTC written from scratch in PyTorch, trained on 894 h | 43.3% test WER with 3.6M parameters, 70× faster than real time on CPU |
-| 🧠 [langchain-agent-tools](https://github.com/gatsoundoujuniior-netizen/langchain-agent-tools) | AI agent built step by step: memory, tools, web search and middleware | LangChain and LangGraph notebook |
-| 📄 [pdf-rag-assistant](https://github.com/gatsoundoujuniior-netizen/pdf-rag-assistant) | RAG over PDF documents with a Streamlit app | LLM-as-a-Judge evaluation |
+| 📄 [pdf-rag-assistant](https://github.com/gatsoundoujuniior-netizen/pdf-rag-assistant) | RAG over PDF documents with a Streamlit app, graded by an LLM judge on 20 questions | Groundedness 4.8/5, 5/5 correct refusals on out-of-document questions |
 
 ## 💼 Internships
 
