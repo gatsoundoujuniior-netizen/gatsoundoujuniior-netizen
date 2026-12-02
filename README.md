@@ -37,7 +37,7 @@ AI engineering student at **HESTIM** in Casablanca. I build **multi-agent system
 - **[Engine Health Monitoring](https://github.com/gatsoundoujuniior-netizen/engine-health-monitoring):** anomaly detection on aircraft engine data with an autoencoder and a VAE, industrialised with DVC, MLflow, FastAPI, Docker and Prometheus/Grafana.
 - **[EV battery anomaly detection](https://github.com/gatsoundoujuniior-netizen/detection-anomalies-batteries-ve):** team engineering project. I own the unsupervised model and the MLOps side (MLflow, model registry, CI, Docker). Next step: data drift monitoring with Evidently.
 - **Multimodal RAG** (publishing soon): text and image search across PDFs, exposed as a tool for a LangChain agent.
-- **J-ONE:** voice interaction in French and English for a humanoid robot, as a team.
+- **J-ONE:** voice interaction in French and English for a Unitree G1 humanoid robot, as a team. My research part: a [speech-to-text Transformer](https://github.com/gatsoundoujuniior-netizen/speech-to-text-transformer) built from scratch, now benchmarked against Whisper large-v3-turbo, the model the robot uses in production.
 
 ## 📂 Selected projects
 
