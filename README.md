@@ -42,6 +42,7 @@ AI engineering student at **HESTIM** in Casablanca. I build **multi-agent system
 
 | Project | What it does | Result |
 |---|---|---|
+| 📈 [autonomous-trading-agents](https://github.com/gatsoundoujuniior-netizen/autonomous-trading-agents) | Autonomous trading agents, from the Alpaca AI hackathon to a 24/7 production system: agents, weekly retrained analyst, Telegram bot, dashboard and CI/CD | ~1,650 automated tests; every rule replayed tick by tick with fees, out of sample and against a placebo before going live |
 | 🛡️ [multi-agent-ai-governance](https://github.com/gatsoundoujuniior-netizen/multi-agent-ai-governance) | Master data management on public SEC data, catalogued in OpenMetadata | 8,485 golden records, 0 duplicates, country completeness from 49% to 98.8% |
 | 🕵️ [REPLYAICHALLENGE](https://github.com/gatsoundoujuniior-netizen/REPLYAICHALLENGE) | Multi-agent fraud detection with a screener, a validator and a Chief Fraud Officer agent | Top 13% of 1,975 teams, €30,600 flagged on a $40 API budget |
 | ✈️ [engine-health-monitoring](https://github.com/gatsoundoujuniior-netizen/engine-health-monitoring) | Aircraft engine health monitoring: an autoencoder learns normal behaviour, its reconstruction error flags degradation (MLOps pipeline in progress) | On NASA C-MAPSS, the score rises before failure on 15/15 unseen engines (Spearman −0.41 vs −0.31 for PCA) |
