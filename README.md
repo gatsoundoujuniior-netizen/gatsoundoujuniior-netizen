@@ -32,6 +32,7 @@ AI engineering student at **HESTIM** in Casablanca. I build **multi-agent system
 
 ## ⚙️ What I'm working on
 
+- **[Autonomous trading agents](https://github.com/gatsoundoujuniior-netizen/autonomous-trading-agents):** a 24/7 trading platform I build and run on my own, born at the Alpaca AI hackathon: agents, a weekly retrained analyst, a Telegram bot and CI/CD deployment to a Linux server. No rule goes live before being replayed tick by tick, out of sample.
 - **[Data governance for AI agents](https://github.com/gatsoundoujuniior-netizen/multi-agent-ai-governance):** team project. I built the Finance master data: one golden record per company from 3 SEC sources. Next step: a governance engine that answers ALLOW or DENY to every data request.
 - **[Engine Health Monitoring](https://github.com/gatsoundoujuniior-netizen/engine-health-monitoring):** anomaly detection on aircraft engine data with an autoencoder and a VAE, industrialised with DVC, MLflow, FastAPI, Docker and Prometheus/Grafana.
 - **[EV battery anomaly detection](https://github.com/gatsoundoujuniior-netizen/detection-anomalies-batteries-ve):** team engineering project. I own the unsupervised model and the MLOps side (MLflow, model registry, CI, Docker). Next step: data drift monitoring with Evidently.
