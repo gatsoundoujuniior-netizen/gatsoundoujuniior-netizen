@@ -15,7 +15,7 @@
 
 </div>
 
-## 👋 About me
+## 👤 About me
 
 AI engineering student at **HESTIM** in Casablanca. I build **multi-agent systems, RAG pipelines and data foundations** that hold up in regulated settings: AML/KYC screening, fraud detection and recruitment automation.
 
@@ -30,7 +30,7 @@ AI engineering student at **HESTIM** in Casablanca. I build **multi-agent system
 </tr>
 </table>
 
-## 🔭 What I'm working on
+## ⚙️ What I'm working on
 
 - **[Data governance for AI agents](https://github.com/gatsoundoujuniior-netizen/multi-agent-ai-governance):** team project. I built the Finance master data: one golden record per company from 3 SEC sources. Next step: a governance engine that answers ALLOW or DENY to every data request.
 - **[Engine Health Monitoring](https://github.com/gatsoundoujuniior-netizen/engine-health-monitoring):** anomaly detection on aircraft engine data with an autoencoder and a VAE, industrialised with DVC, MLflow, FastAPI, Docker and Prometheus/Grafana.
@@ -38,7 +38,7 @@ AI engineering student at **HESTIM** in Casablanca. I build **multi-agent system
 - **Multimodal RAG** (publishing soon): text and image search across PDFs, exposed as a tool for a LangChain agent.
 - **J-ONE:** voice interaction in French and English for a humanoid robot, as a team.
 
-## 🚀 Selected projects
+## 📂 Selected projects
 
 | Project | What it does | Result |
 |---|---|---|
@@ -54,7 +54,7 @@ AI engineering student at **HESTIM** in Casablanca. I build **multi-agent system
 - **ScreenEdge Africa, AML / RegTech:** PEP screening agent across 13 countries, 90.8% recall. The code is private.
 - **Holokia, AI & Automation:** AI recruitment platform with CV scoring and meeting reports. The code is private.
 
-## 🛠️ Tech stack
+## 🧰 Tech stack
 
 <div align="center">
 
@@ -92,7 +92,7 @@ AI engineering student at **HESTIM** in Casablanca. I build **multi-agent system
 
 </div>
 
-## 🏅 Certifications
+## 🎓 Certifications
 
 <p>
   <img src="https://img.shields.io/badge/Anthropic-AI_Fluency-D97757?style=flat-square&logo=anthropic&logoColor=white&labelColor=0a0624" alt="Anthropic AI Fluency">
@@ -100,7 +100,7 @@ AI engineering student at **HESTIM** in Casablanca. I build **multi-agent system
   <img src="https://img.shields.io/badge/IBM-Data_Science_series-0F62FE?style=flat-square&logo=ibm&logoColor=white&labelColor=0a0624" alt="IBM Data Science">
   <img src="https://img.shields.io/badge/Google-Agile_Project_Management-4285F4?style=flat-square&logo=google&logoColor=white&labelColor=0a0624" alt="Google Agile Project Management"></p>
 
-## 📈 GitHub activity
+## 📊 GitHub activity
 
 <div align="center">
 
